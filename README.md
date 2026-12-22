@@ -17,8 +17,13 @@ Ein Klick aufs fka-Logo schaltet in den Dunkelmodus.
 python -I export.py design/Main.dc.html
 ```
 
-Schreibt `public/index.html` und `public/llms.txt` neu und packt `public/` in `asapvo-mag.zip` (für vercel.com/drop).
+Schreibt `public/index.html` und `public/llms.txt` neu (und als Nebenprodukt `asapvo-mag.zip`).
 Bio und Links stehen oben in `export.py`.
+
+## Deploy
+
+Das Repo ist mit dem Vercel-Projekt verbunden: Jeder Push auf `main` geht live auf fka.world.
+Vercel baut nichts, es liefert `public/` unverändert aus.
 
 ## Links
 
